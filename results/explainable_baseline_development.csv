@@ -1,0 +1,3 @@
+prediction,triggered_rule,similarity_score,dates_before,dates_after,id,gold_label,correct
+yes,R2: Different date lists,0.8324324324324325,"['31. Dezember 2028', '31. Juli 2027']","['31. Dezember 2028', '31. Juli 2027', '31. Dezember 2028']",PL-01,yes,True
+no,R1: Identical texts,1.0,[],[],PL-02,no,True

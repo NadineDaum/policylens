@@ -1,0 +1,15 @@
+# Python 3.12 recommended (original notebook kernel: 3.12.2)
+# Core analysis and optional notebook visualization
+pandas>=2.2,<3
+matplotlib>=3.8,<4
+
+# Match the version recorded in the original LLM experiment config.
+# The evaluation verifies the output schema against that configuration.
+pydantic==2.8.2
+
+# Notebook execution and rich displays
+ipython>=8,<10
+ipykernel>=6,<8
+
+# Ollama is a separate application; no Python Ollama client is needed.
+# difflib, re, json, hashlib, urllib and pathlib are Python standard library.

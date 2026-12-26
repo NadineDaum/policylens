@@ -1,0 +1,4 @@
+method,correct_predictions,total_samples,accuracy
+prediction_exact,2,2,1.0
+prediction_threshold,2,2,1.0
+prediction_baseline,2,2,1.0

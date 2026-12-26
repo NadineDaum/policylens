@@ -1,0 +1,5 @@
+check,passed_or_flagged,n
+LLM change type correct,2,8
+Both evidence lists exact,3,8
+Label/type consistent,8,8
+Needs human review (automatic flag),5,8

@@ -1,0 +1,3 @@
+method,n,correct,accuracy,precision_yes,recall_yes,f1_yes,unclear
+baseline,8,7,0.875,0.8333333333333334,1.0,0.9090909090909091,0
+llm,8,7,0.875,0.8333333333333334,1.0,0.9090909090909091,0
